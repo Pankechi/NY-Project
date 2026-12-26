@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New Year Timeline 🎄</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <canvas id="snow"></canvas>
+    <div class="lights" id="lights" aria-hidden="true"></div>
+
+    <main id="deck">
+      <section class="slide active">
+        <div class="center">
+          <div class="flourish">❄ ✦ ❄</div>
+          <h1>New Year Timeline</h1>
+          <p>
+            I thought about a decent New Year present and came up with a simple
+            idea. On the verge of a new year we can look back and remember the
+            journey we had. Without further ado, during this year we:
+          </p>
+          <div class="hint">press → or swipe to begin</div>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">1</span>
+            <p>
+              Raised a few serious questions, like: "How squiggly can a career
+              be?", "How to be a successful CV writer?", "Can your dream job be
+              stressful?".
+            </p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/1.jpg" alt="Illustration for point 1" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">2</span>
+            <p>
+              Exposed ourselves to our deepest fears and experienced the
+              strongest feelings. Thanks to that we now have some tricks to
+              overcome the fear up our sleeves, and even know how to read
+              between the headlines.
+            </p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/2.png" alt="Illustration for point 2" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">3</span>
+            <p>
+              We fought decision fatigue and experienced culture shock. On top
+              of that, we figured out which risks both of us would be willing to
+              take.
+            </p>
+          </div>
+          <figure class="item-media duo">
+            <img
+              data-src="assets/3-1.png"
+              alt="Illustration for point 3, part 1"
+            />
+            <img
+              data-src="assets/3-2.png"
+              alt="Illustration for point 3, part 2"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">4</span>
+            <p>Cried with the world and prayed for Punch the monkey.</p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/4.jpg" alt="Illustration for point 4" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">5</span>
+            <p>Dived into wellness trends, superfood, and healthcare.</p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/5.png" alt="Illustration for point 5" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">6</span>
+            <p>
+              Learned about counterfeit rings and top-notch fakes, the
+              difference between punishment and rehabilitation, and followed the
+              history of criminal investigation through the ages.
+            </p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/6.png" alt="Illustration for point 6" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">7</span>
+            <p>
+              Improved our haggling skills so now even the toughest seller will
+              budge on price for us. And now we know that one should never use
+              BNPL systems 'cause they might pay dearly for it.
+            </p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/7.png" alt="Illustration for point 7" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">8</span>
+            <p>
+              Picked up some useful communication skills like: how not to be
+              tone-deaf and always read the room, how to act if someone includes
+              you in small talk but you're Slavic person, and how to give
+              feedback flawlessly.
+            </p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/8.png" alt="Illustration for point 8" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">9</span>
+            <p>
+              Complained about the weather like a pro and described our plans
+              that were ruined by the weather.
+            </p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/9.png" alt="Illustration for point 9" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">10</span>
+            <p>
+              Experienced a burst of inspiration that could break through a
+              creative wall, discussed the prices of artworks, and observed a
+              revival of vinyl.
+            </p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/10.png" alt="Illustration for point 10" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">11</span>
+            <p>
+              Observed the biggest reunion, listened to the guys who were living
+              with their parents, spouses, siblings and their siblings' spouses
+              and kids under one roof. And we will never take advantage of
+              women, especially if we have a strong passport.
+            </p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/11.png" alt="Illustration for point 11" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">12</span>
+            <p>
+              Had a game of Building Guessr, hunted for the best apartment, and
+              visited Rita Ora's fancy home.
+            </p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/12.png" alt="Illustration for point 12" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">13</span>
+            <p>
+              Witnessed a feud between solid allies, and yapped about Brexit and
+              if it was worth all the hassle and pain.
+            </p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/13.jpg" alt="Illustration for point 13" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">14</span>
+            <p>
+              Had a discussion about whether it's ok to make your passion pay
+              your bills, and read a story that shows us it's never too late to
+              pick up a new hobby.
+            </p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/14.png" alt="Illustration for point 14" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">15</span>
+            <p>
+              Found out why men grow beards, picked up some style cultivation
+              techniques, were horrified by AI faces, and discussed what we make
+              of Steve and Taylor.
+            </p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/15.png" alt="Illustration for point 15" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">16</span>
+            <p>Took the ISFJ and friendship tests.</p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/16.png" alt="Illustration for point 16" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">17</span>
+            <p>
+              Realised that we need to be bored, trained to escape the boring
+              conversations, and grasped the art of doing nothing flawlessly.
+            </p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/17.png" alt="Illustration for point 17" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">18</span>
+            <p>
+              Made commitments and learned about the benefits of having a
+              workout buddy.
+            </p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/18.png" alt="Illustration for point 18" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">19</span>
+            <p>
+              Were tricked by the picture of lucrative career in clipping,
+              listened to a podcast, and realised the importance of people, who
+              play a watchdog role.
+            </p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/19.png" alt="Illustration for point 19" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">20</span>
+            <p>
+              Learned how to monetise colours, what colours mean and how they
+              change our life, and how we see them.
+            </p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/20.png" alt="Illustration for point 20" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">21</span>
+            <p>
+              Learned more about the history behind an advent calendar, what
+              makes you local, peculiar British things for home, and how
+              languages perish.
+            </p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/21.png" alt="Illustration for point 21" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide">
+        <div class="item-inner">
+          <div class="item-text">
+            <span class="num">22</span>
+            <p>
+              Spent some time with one grumpy old pal and his neighbours (and it
+              was amazing).
+            </p>
+          </div>
+          <figure class="item-media">
+            <img data-src="assets/22.png" alt="Illustration for point 22" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide finale">
+        <div class="center">
+          <div class="tree">🎄</div>
+          <p>
+            I want to thank you for being with me on this lovely journey and for
+            your genuine guidance.
+          </p>
+          <h1>Happy New Year, Kate.</h1>
+          <p>
+            You are wonderful person and I wish 2027 will bring you all the
+            peace and pleasure, and every dream, even the boldest one, come
+            true.
+          </p>
+          <div class="flourish">✦ ❄ ✦</div>
+        </div>
+      </section>
+    </main>
+
+    <div class="controls">
+      <button id="prev" aria-label="Previous slide">‹</button>
+      <div class="progress"><div class="bar" id="bar"></div></div>
+      <span class="counter" id="counter">1 / 24</span>
+      <button id="next" aria-label="Next slide">›</button>
+    </div>
+  </body>
+</html>
