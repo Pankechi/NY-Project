@@ -1,11 +1,26 @@
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("assets/fonts/roboto-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Roboto";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("assets/fonts/roboto-latin-italic.woff2") format("woff2");
+}
+
 :root {
-  --bg1: #0a1a33;
-  --bg2: #12294f;
+  --bg1: #0a2418;
+  --bg2: #14402c;
   --gold: #e8c476;
   --gold-soft: rgba(232, 196, 118, 0.35);
   --ink: #f3efe6;
   --ink-dim: rgba(243, 239, 230, 0.72);
-  --serif: Georgia, "Times New Roman", serif;
+  --font: "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 * {
   margin: 0;
@@ -17,13 +32,13 @@ body {
   height: 100%;
 }
 body {
-  font-family: var(--serif);
+  font-family: var(--font);
   color: var(--ink);
   background: radial-gradient(
     120% 90% at 50% 0%,
     var(--bg2) 0%,
     var(--bg1) 60%,
-    #060f1f 100%
+    #05130c 100%
   );
   overflow: hidden;
 }
@@ -155,19 +170,6 @@ h1 {
   max-width: 900px;
   text-align: center;
 }
-.num {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 2.4rem;
-  height: 2.4rem;
-  border-radius: 50%;
-  border: 1px solid var(--gold-soft);
-  color: var(--gold);
-  font-size: 1.15rem;
-  margin-bottom: 0.9rem;
-  background: rgba(232, 196, 118, 0.07);
-}
 .item-text p {
   font-size: clamp(1rem, 1.5vw, 1.22rem);
   line-height: 1.75;
@@ -186,9 +188,6 @@ h1 {
   max-height: 100%;
   object-fit: contain;
   border-radius: 14px;
-  border: 1px solid rgba(232, 196, 118, 0.22);
-  background: rgba(255, 255, 255, 0.04);
-  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
 }
 .item-media.duo img {
   max-width: calc(50% - 0.45rem);
@@ -206,24 +205,28 @@ h1 {
   gap: 1rem;
   padding: 0.55rem 1rem;
   border-radius: 999px;
-  background: rgba(10, 22, 42, 0.72);
+  background: rgba(8, 26, 18, 0.72);
   border: 1px solid rgba(232, 196, 118, 0.22);
   backdrop-filter: blur(8px);
 }
 .controls button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 42px;
   height: 42px;
+  padding: 0;
   border-radius: 50%;
   border: 1px solid var(--gold-soft);
   background: transparent;
   color: var(--gold);
-  font-size: 1.3rem;
+  font-size: 1.4rem;
   line-height: 1;
   cursor: pointer;
   transition:
     background 0.25s ease,
     opacity 0.25s ease;
-  font-family: var(--serif);
+  font-family: var(--font);
 }
 .controls button:hover:not(:disabled) {
   background: rgba(232, 196, 118, 0.14);
@@ -246,13 +249,6 @@ h1 {
   border-radius: 2px;
   transition: width 0.55s ease;
 }
-.counter {
-  font-size: 0.9rem;
-  color: var(--ink-dim);
-  min-width: 56px;
-  text-align: center;
-}
-
 /* ---------- mobile ---------- */
 @media (max-width: 820px) {
   .slide {
@@ -263,12 +259,6 @@ h1 {
   }
   .item-media {
     height: min(36vh, 300px);
-  }
-  .num {
-    width: 2rem;
-    height: 2rem;
-    font-size: 1rem;
-    margin-bottom: 0.7rem;
   }
 }
 @media (prefers-reduced-motion: reduce) {

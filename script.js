@@ -5,7 +5,6 @@
     prevBtn = document.getElementById("prev"),
     nextBtn = document.getElementById("next"),
     bar = document.getElementById("bar"),
-    counter = document.getElementById("counter"),
     reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   function loadAround(i) {
@@ -23,7 +22,6 @@
       s.classList.toggle("active", i === current);
     });
     bar.style.width = ((current + 1) / total) * 100 + "%";
-    counter.textContent = current + 1 + " / " + total;
     prevBtn.disabled = current === 0;
     nextBtn.disabled = current === total - 1;
     loadAround(current);
