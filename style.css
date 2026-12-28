@@ -167,7 +167,7 @@ h1 {
   align-items: center;
   gap: clamp(1rem, 2.5vh, 1.6rem);
   width: 100%;
-  max-width: 900px;
+  max-width: 1200px;
   text-align: center;
 }
 .item-text p {
@@ -181,7 +181,7 @@ h1 {
   justify-content: center;
   gap: 0.9rem;
   width: 100%;
-  height: min(46vh, 460px);
+  height: min(62vh, 640px);
 }
 .item-media img {
   max-width: 100%;
